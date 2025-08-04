@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/deploying-todo/static/css/main.d6b490a2.css",
+    "main.js": "/deploying-todo/static/js/main.8d79c271.js",
+    "static/js/453.96453769.chunk.js": "/deploying-todo/static/js/453.96453769.chunk.js",
+    "index.html": "/deploying-todo/index.html",
+    "main.d6b490a2.css.map": "/deploying-todo/static/css/main.d6b490a2.css.map",
+    "main.8d79c271.js.map": "/deploying-todo/static/js/main.8d79c271.js.map",
+    "453.96453769.chunk.js.map": "/deploying-todo/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d6b490a2.css",
+    "static/js/main.8d79c271.js"
+  ]
+}
